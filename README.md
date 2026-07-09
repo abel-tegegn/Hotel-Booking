@@ -116,8 +116,10 @@ AUTH_TRUST_HOST=http://localhost:3000
 STRIPE_SECRET_KEY=YOUR-STRIPE-SECRET-KEY
 NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=YOUR-STRIPE-PUBLISHABLE-KEY
 
-Back Office
+LIVE DEMO
 Live Version: https://nextjs-hotel-booking-back-office.vercel.app/
+
+
 # PRODUCTION URL
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 
